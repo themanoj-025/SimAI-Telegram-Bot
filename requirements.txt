@@ -11,7 +11,7 @@ google-generativeai>=0.8.6
 
 # API observability
 prometheus-client>=0.26.0
-fastapi>=0.165.1
+fastapi>=0.167.0
 uvicorn>=0.56.0
 slowapi>=0.1.10
 
