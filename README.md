@@ -1,6 +1,13 @@
 # AI Daily Telegram Bot
 
 <p align="center">
+  <a href="./brag-output/brag-readme.mp4">
+    <img src="./brag-output/teaser.gif" alt="AI Daily Telegram Bot launch video preview" width="100%" />
+  </a>
+</p>
+
+
+<p align="center">
   <img src="https://img.shields.io/badge/AI%20Daily%20Bot-Telegram%20News-2CA5E0?style=for-the-badge" alt="AI Daily Telegram Bot badge banner">
 </p>
 
