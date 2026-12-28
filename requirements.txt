@@ -6,7 +6,7 @@ beautifulsoup4>=4.15.0
 lxml>=6.2.1
 httpx>=0.28.1,<0.30
 python-dotenv>=1.2.4
-apscheduler>=3.11.3
+apscheduler>=3.11.4
 google-generativeai>=0.8.6
 
 # API observability
