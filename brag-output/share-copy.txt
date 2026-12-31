@@ -1,0 +1,4 @@
+Stop checking 16 tabs for AI news. AI Daily Telegram Bot scrapes 16+ industry feeds, arXiv categories (cs.AI, cs.LG, cs.CL, cs.CV), and lab blogs, deduplicates them in SQLite, summarizes them with Google Gemini, and delivers scheduled digests straight to Telegram.
+
+Built with python-telegram-bot, APScheduler, SQLite, Gemini, and FastAPI health checks.
+https://github.com/themanoj-025/AI-Telegram-News-Bot

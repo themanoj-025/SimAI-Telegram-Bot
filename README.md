@@ -1,6 +1,13 @@
 # AI Daily Telegram Bot
 
 <p align="center">
+  <a href="./brag-output/brag-readme.mp4">
+    <img src="./brag-output/teaser.gif" alt="AI Daily Telegram Bot launch video preview" width="100%" />
+  </a>
+</p>
+
+
+<p align="center">
   <img src="https://img.shields.io/badge/AI%20Daily%20Bot-Telegram%20News-2CA5E0?style=for-the-badge" alt="AI Daily Telegram Bot badge banner">
 </p>
 
@@ -16,9 +23,6 @@
 > An automated AI and machine learning news curation bot for Telegram. It scrapes 16+ industry feeds, arXiv categories, and research blogs, summarizes articles via Google Gemini, caches updates in SQLite to eliminate duplicate notifications, and broadcasts periodic digests on a configurable schedule.
 
 **Status:** Prototype portfolio project. Built to demonstrate asynchronous bot engineering, multi-source feed scraping, deduplicated local caching, and LLM text summarization.
-
-<!-- TODO[L2-01]: Capture a screenshot of the Telegram bot responding to /summary and /latest; save to docs/assets/bot-chat.png (owner: Maintainer) -->
-
 <p align="center">
   <a href="#what-it-does">What It Does</a> •
   <a href="#quick-facts">Quick Facts</a> •
